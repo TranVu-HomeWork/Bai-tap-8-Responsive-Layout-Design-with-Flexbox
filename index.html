@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bộ Sưu Tập Ảnh Trưng Bày (Gallery)</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      h2 {
+        margin-top: 10px;
+        background-color: #1a1a1a;
+        color: white;
+        text-align: center;
+        font-size: 14px;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        padding: 20px;
+        border-radius: 20px 20px 0 0;
+      }
+
+      .container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-content: space-around;
+        background-color: #2a2a2a;
+        padding: 20px;
+        width: 100%;
+        margin: 0 auto;
+        gap: 10px;
+      }
+
+      .gallery-item {
+        width: 30%;
+        height: 150px;
+        object-fit: cover;
+        border-radius: 4px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Photo gallery</h2>
+    <div class="container">
+      <img
+        src="/anh-phong-canh-dep-1.jpg"
+        alt="Ảnh phong cảnh 1"
+        class="gallery-item"
+      />
+      <img
+        src="/anh-phong-canh-dep-2.jpg"
+        alt="Ảnh phong cảnh 2"
+        class="gallery-item"
+      />
+      <img
+        src="/anh-phong-canh-dep-3.jpg"
+        alt="Ảnh phong cảnh 3"
+        class="gallery-item"
+      /><img
+        src="/anh-phong-canh-dep-4.jpg"
+        alt="Ảnh phong cảnh 4"
+        class="gallery-item"
+      />
+      <img
+        src="/anh-phong-canh-dep-5.jpg"
+        alt="Ảnh phong cảnh 5"
+        class="gallery-item"
+      /><img
+        src="/anh-phong-canh-dep-6.jpg"
+        alt="Ảnh phong cảnh 6"
+        class="gallery-item"
+      />
+      <img
+        src="/anh-phong-canh-dep-7.jpg"
+        alt="Ảnh phong cảnh 7"
+        class="gallery-item"
+      /><img
+        src="/anh-phong-canh-dep-8.jpg"
+        alt="Ảnh phong cảnh 8"
+        class="gallery-item"
+      />
+      <img
+        src="/anh-phong-canh-dep-9.jpg"
+        alt="Ảnh phong cảnh 9"
+        class="gallery-item"
+      />
+    </div>
+  </body>
+</html>
